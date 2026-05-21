@@ -1,0 +1,14 @@
+{
+  "predicted_condition": "Service Recommended",
+  "confidence": 0.568,
+  "anomaly_score": null,
+  "severity": "High",
+  "health_score": 56.36,
+  "recommendation_title": "General Inspection Suggested",
+  "recommendation": "Review the live signal patterns and inspect the motor mechanically before continued operation.",
+  "recommendation_actions": [
+    "Inspect the motor mechanically before extended operation.",
+    "Review the latest live signal and FFT plots for abnormal behavior."
+  ],
+  "explanation": "The model prediction is based on elevated vibration RMS, strong low-frequency vibration energy, high acoustic energy. Current health score indicates high maintenance urgency."
+}

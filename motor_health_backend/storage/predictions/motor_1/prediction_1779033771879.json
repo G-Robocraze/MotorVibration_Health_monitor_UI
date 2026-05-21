@@ -1,0 +1,9 @@
+{
+  "predicted_condition": "Service Recommended",
+  "confidence": 0.602,
+  "anomaly_score": null,
+  "severity": "High",
+  "health_score": 57.03999999999999,
+  "recommendation": "Review the raw signal and feature trends. Inspect the motor mechanically before continued operation.",
+  "explanation": "Vibration RMS 0.353, dominant frequency 2.0 Hz, and audio spectral energy 18.572 influenced the result. Current health score indicates high maintenance urgency."
+}

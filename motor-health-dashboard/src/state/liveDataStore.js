@@ -1,0 +1,20 @@
+export const emptyLiveSnapshot = {
+  device_status: {
+    port: null,
+    baud_rate: 115200,
+    connection_status: 'Disconnected',
+    packet_rate: 0,
+    dropped_packets: 0,
+    stream_mode: 'Stopped',
+    firmware_version: 'Unknown',
+    imu_status: 'Unknown',
+    microphone_status: 'Unknown',
+    last_error: null,
+  },
+  console: [],
+  vibration_points: [],
+  audio_points: [],
+  vibration_fft: { frequencies: [], magnitudes: [] },
+  audio_fft: { frequencies: [], magnitudes: [] },
+  buffer_size: 0,
+};

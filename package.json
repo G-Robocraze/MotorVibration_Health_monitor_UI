@@ -1,0 +1,11 @@
+{
+  "name": "motor-health-usb-workstation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bootstrap": "node scripts/bootstrap.mjs",
+    "postinstall": "node scripts/bootstrap.mjs --quiet",
+    "dev": "node scripts/dev-runner.mjs",
+    "build": "npm --prefix motor-health-dashboard run build"
+  }
+}

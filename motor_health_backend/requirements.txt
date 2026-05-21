@@ -1,12 +1,11 @@
 fastapi
 uvicorn
+websockets
 numpy
 scipy
-librosa
 scikit-learn
-matplotlib
-plotly
 sqlalchemy
 pydantic
 pandas
-python-multipart
+pyserial
+joblib

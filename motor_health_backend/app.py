@@ -1,15 +1,18 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from database.db import engine, Base
-from database.models import Motor, Dataset, MLModel
-from routes import motor, dataset, model, inference
 
-# Initialize database tables
-Base.metadata.create_all(bind=engine)
+from api.analysis_routes import router as analysis_router
+from api.dataset_routes import router as dataset_router
+from api.motor_routes import router as motor_router
+from api.prediction_routes import router as prediction_router
+from api.training_routes import router as training_router
+from api.usb_routes import router as usb_router
+from db import init_db
 
-app = FastAPI(title="Motor Health Predictive Maintenance API")
+init_db()
 
-# Configure CORS
+app = FastAPI(title="USB Motor Health Analysis Workstation")
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -18,11 +21,17 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-app.include_router(motor.router)
-app.include_router(dataset.router)
-app.include_router(model.router)
-app.include_router(inference.router)
+app.include_router(motor_router)
+app.include_router(usb_router)
+app.include_router(dataset_router)
+app.include_router(training_router)
+app.include_router(prediction_router)
+app.include_router(analysis_router)
+
 
 @app.get("/")
 def root():
-    return {"message": "Motor Health API is running"}
+    return {
+        "message": "USB Motor Health Analysis Workstation API is running",
+        "transport": "USB Serial Only",
+    }

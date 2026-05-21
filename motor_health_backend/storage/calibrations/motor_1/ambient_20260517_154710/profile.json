@@ -1,0 +1,12 @@
+{
+  "raw_mean": 52.91730279898219,
+  "raw_std": 38807.5232716109,
+  "raw_rms": 38807.5593501776,
+  "raw_peak": 274591.0,
+  "mic_rms_mean": 0.00366212213740458,
+  "mic_peak_mean": 0.007783239821882951,
+  "noise_floor": 77615.0465432218,
+  "method": "mean_subtraction_and_noise_floor_gating",
+  "sample_count": 1572,
+  "duration_sec": 15
+}

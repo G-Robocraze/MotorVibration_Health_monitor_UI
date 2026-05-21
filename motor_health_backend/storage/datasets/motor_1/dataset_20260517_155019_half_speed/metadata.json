@@ -1,0 +1,12 @@
+{
+  "motor_id": 1,
+  "motor_name": "DC Motor",
+  "condition_label": "Half Speed",
+  "speed_label": "Half Speed",
+  "duration_sec": 30,
+  "sampling_rate": 1000.0,
+  "started_at": 1779033019419,
+  "ended_at": 1779033049525,
+  "packet_count": 3010,
+  "dropped_packet_count": 0
+}
